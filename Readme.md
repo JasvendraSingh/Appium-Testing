@@ -1,0 +1,1 @@
+This is an Appium test for MyDemoApp by Sauce Labs.
