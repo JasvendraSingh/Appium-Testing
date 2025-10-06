@@ -1,8 +1,8 @@
 {
   "appium:platformName": "Android",
-  "appium:platformVersion": "10",
-  "appium:deviceName": "Nokia_6.1_Plus",
-  "appium:udid": "DRGID19082203620",
+  "appium:platformVersion": "xx",
+  "appium:deviceName": "xxx",
+  "appium:udid": "xxxx",
   "appium:appPackage": "com.saucelabs.mydemoapp.rn",
   "appium:appActivity": "com.saucelabs.mydemoapp.rn.MainActivity",
   "appium:automationName": "UiAutomator2",
